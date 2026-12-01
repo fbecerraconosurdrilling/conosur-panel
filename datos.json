@@ -7,7 +7,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "01/12/2026-08:42:42"
+        "ultima_lectura": "01/12/2026-08:47:57"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "01/12/2026-08:42:42"
+        "ultima_lectura": "01/12/2026-08:47:57"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "01/12/2026-08:42:57"
+        "ultima_lectura": "01/12/2026-08:48:12"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "01/12/2026-08:42:42"
+        "ultima_lectura": "01/12/2026-08:47:57"
       },
       "camaras": [
         {
@@ -148,7 +148,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "01/12/2026-08:42:57"
+        "ultima_lectura": "01/12/2026-08:48:12"
       },
       "camaras": [
         {
@@ -177,7 +177,44 @@
       "nombre": "CERRO LINDO",
       "sede": "NOA",
       "starlink_id": "ut01000000-00000000-00d5ead8"
+    },
+    {
+      "_estado": {
+        "online": false
+      },
+      "antena": {
+        "estado": "OK",
+        "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
+        "ultima_lectura": "01/12/2026-08:48:12"
+      },
+      "camaras": [
+        {
+          "estado": "OK",
+          "name": "SOCOM - R4 - CT",
+          "serial": "J64968547",
+          "tipo": "SOCOM - R4 - CT",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "SOCOM - R4 - CI",
+          "serial": "BH3710157",
+          "tipo": "SOCOM - R4 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "FAIL",
+          "name": "Zonda - Exterior",
+          "serial": "BF7706790",
+          "tipo": "Zonda - Exterior",
+          "ultima_conexion": null
+        }
+      ],
+      "estado_proyecto": "Activo",
+      "nombre": "SOCOMPA",
+      "sede": "NOA",
+      "starlink_id": "ut11800705-82113804-190b85ca"
     }
   ],
-  "timestamp": "2026-12-01T08:43:44"
+  "timestamp": "2026-12-01T08:48:56"
 }
