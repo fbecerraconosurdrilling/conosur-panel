@@ -5,9 +5,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "02/12/2026-07:38:57"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -39,12 +39,12 @@
     },
     {
       "_estado": {
-        "online": false
+        "online": true
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "02/12/2026-07:38:42"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -76,12 +76,12 @@
     },
     {
       "_estado": {
-        "online": false
+        "online": true
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "02/12/2026-07:38:57"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -113,12 +113,12 @@
     },
     {
       "_estado": {
-        "online": false
+        "online": true
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "02/12/2026-07:38:57"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -146,9 +146,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "02/12/2026-07:38:57"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -183,9 +183,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "02/12/2026-07:38:57"
+        "ultima_lectura": "02/12/2026-08:40:42"
       },
       "camaras": [
         {
@@ -216,5 +216,5 @@
       "starlink_id": "ut11800705-82113804-190b85ca"
     }
   ],
-  "timestamp": "2026-12-02T08:36:12"
+  "timestamp": "2026-12-02T08:41:23"
 }
