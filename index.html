@@ -42,17 +42,48 @@
       margin: 0;
       padding: clamp(14px, 3vw, 28px);
       -webkit-font-smoothing: antialiased;
+      position: relative;
+      overflow-x: hidden;
     }
 
     body.modal-open { overflow: hidden; }
 
-    .container { max-width: 1400px; margin: 0 auto; }
+    .container { max-width: 1400px; margin: 0 auto; position: relative; z-index: 2; }
 
     .mono { font-family: var(--font-mono); font-size: 0.92em; }
 
     :focus-visible {
       outline: 2px solid var(--blue);
       outline-offset: 2px;
+    }
+
+    /* ---------- Fondo con grid animado ---------- */
+    .bg-grid {
+      position: fixed;
+      inset: -50px;
+      background-image:
+        radial-gradient(ellipse at top left, #1e5fb418 0%, transparent 50%),
+        radial-gradient(ellipse at bottom right, #2e7be012 0%, transparent 50%),
+        linear-gradient(#232a3312 1px, transparent 1px),
+        linear-gradient(90deg, #232a3312 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+      animation: gridDrift 30s linear infinite;
+    }
+
+    @keyframes gridDrift {
+      0%   { background-position: 0 0, 0 0, 0 0, 0 0; }
+      100% { background-position: 0 0, 0 0, 40px 40px, 40px 40px; }
+    }
+
+    /* ---------- Canvas de nodos 3D (partículas) ---------- */
+    #nodes-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.85;
     }
 
     /* ---------- Cabecera ---------- */
@@ -466,6 +497,10 @@
   </style>
 </head>
 <body>
+  <!-- Fondo de partículas -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="nodes-canvas" aria-hidden="true"></canvas>
+
   <div class="container">
     <header class="header-info">
       <div class="brand">
@@ -819,6 +854,76 @@
       }
     });
 
+    /* ---------- Fondo de partículas: nodos 3D ---------- */
+
+    function initNodes() {
+      const canvas = document.getElementById("nodes-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      let w, h;
+      function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+      resize();
+      window.addEventListener("resize", resize);
+      const NODES = 70;
+      const nodes = [];
+      for (let i = 0; i < NODES; i++) {
+        nodes.push({
+          x: (Math.random() - 0.5) * 1.6, y: (Math.random() - 0.5) * 1.6, z: Math.random() * 0.9 + 0.1,
+          vx: (Math.random() - 0.5) * 0.0008, vy: (Math.random() - 0.5) * 0.0008, vz: (Math.random() - 0.5) * 0.0004,
+        });
+      }
+      const FOV = 500;
+      let mx = 0, my = 0;
+      window.addEventListener("mousemove", (e) => {
+        mx = (e.clientX / window.innerWidth - 0.5) * 0.15;
+        my = (e.clientY / window.innerHeight - 0.5) * 0.15;
+      });
+      function project(n) {
+        const scale = FOV / (FOV + n.z * FOV);
+        const cosX = Math.cos(mx), sinX = Math.sin(mx);
+        const cosY = Math.cos(my), sinY = Math.sin(my);
+        let y1 = n.y * cosX - n.z * sinX;
+        let z1 = n.y * sinX + n.z * cosX;
+        let x1 = n.x * cosY + z1 * sinY;
+        let z2 = -n.x * sinY + z1 * cosY;
+        return { x: w / 2 + x1 * w * 0.7 * scale, y: h / 2 + y1 * h * 0.7 * scale, z: z2, scale };
+      }
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        nodes.forEach(n => {
+          n.x += n.vx; n.y += n.vy; n.z += n.vz;
+          if (Math.abs(n.x) > 0.9) n.vx *= -1;
+          if (Math.abs(n.y) > 0.9) n.vy *= -1;
+          if (n.z < 0.05 || n.z > 1.2) n.vz *= -1;
+        });
+        const proyectados = nodes.map(project);
+        const MAX_DIST = 170;
+        for (let i = 0; i < proyectados.length; i++) {
+          for (let j = i + 1; j < proyectados.length; j++) {
+            const a = proyectados[i], b = proyectados[j];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            if (d < MAX_DIST) {
+              const alpha = (1 - d / MAX_DIST) * 0.18 * Math.min(a.scale, b.scale);
+              ctx.strokeStyle = `rgba(46, 123, 224, ${alpha})`;
+              ctx.lineWidth = 0.6;
+              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+            }
+          }
+        }
+        proyectados.forEach(p => {
+          const r = Math.max(0.8, 2.2 * p.scale);
+          const alpha = Math.min(0.9, p.scale * 0.9);
+          ctx.fillStyle = `rgba(80, 170, 255, ${alpha})`;
+          ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();
+        });
+        requestAnimationFrame(draw);
+      }
+      draw();
+    }
+
+    /* ---------- Inicio ---------- */
+
+    initNodes();
     cargarDatos();
     setInterval(cargarDatos, REFRESH_MS);
   </script>
