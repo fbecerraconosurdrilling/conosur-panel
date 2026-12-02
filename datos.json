@@ -7,7 +7,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -148,7 +148,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -185,7 +185,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "02/12/2026-08:40:42"
+        "ultima_lectura": "02/12/2026-08:45:57"
       },
       "camaras": [
         {
@@ -196,11 +196,11 @@
           "ultima_conexion": null
         },
         {
-          "estado": "FAIL",
+          "estado": "OK",
           "name": "SOCOM - R4 - CI",
           "serial": "BH3710157",
           "tipo": "SOCOM - R4 - CI",
-          "ultima_conexion": 1796126048.8057172
+          "ultima_conexion": null
         },
         {
           "estado": "FAIL",
@@ -216,5 +216,5 @@
       "starlink_id": "ut11800705-82113804-190b85ca"
     }
   ],
-  "timestamp": "2026-12-02T08:41:23"
+  "timestamp": "2026-12-02T08:46:32"
 }
