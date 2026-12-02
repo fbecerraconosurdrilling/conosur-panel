@@ -5,9 +5,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "01/12/2026-08:52:57"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
@@ -39,12 +39,12 @@
     },
     {
       "_estado": {
-        "online": true
+        "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "01/12/2026-08:53:12"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
@@ -76,12 +76,12 @@
     },
     {
       "_estado": {
-        "online": true
+        "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "01/12/2026-08:53:27"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
@@ -113,12 +113,12 @@
     },
     {
       "_estado": {
-        "online": true
+        "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "01/12/2026-08:53:12"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
@@ -143,20 +143,20 @@
     },
     {
       "_estado": {
-        "online": true
+        "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "01/12/2026-08:53:27"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
-          "estado": "OK",
+          "estado": "FAIL",
           "name": "CERRLIN - HY01 - CI",
           "serial": "K96400783",
           "tipo": "CERRLIN - HY01 - CI",
-          "ultima_conexion": null
+          "ultima_conexion": 1796126048.8057172
         },
         {
           "estado": "OK",
@@ -166,11 +166,11 @@
           "ultima_conexion": null
         },
         {
-          "estado": "OK",
+          "estado": "FAIL",
           "name": "CERRLIN - HY01 - CT",
           "serial": "L42488892",
           "tipo": "CERRLIN - HY01 - CT",
-          "ultima_conexion": null
+          "ultima_conexion": 1796126048.8057172
         }
       ],
       "estado_proyecto": "Activo",
@@ -183,9 +183,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "01/12/2026-08:52:57"
+        "ultima_lectura": "02/12/2026-02:42:57"
       },
       "camaras": [
         {
@@ -196,11 +196,11 @@
           "ultima_conexion": null
         },
         {
-          "estado": "OK",
+          "estado": "FAIL",
           "name": "SOCOM - R4 - CI",
           "serial": "BH3710157",
           "tipo": "SOCOM - R4 - CI",
-          "ultima_conexion": null
+          "ultima_conexion": 1796126048.8057172
         },
         {
           "estado": "FAIL",
@@ -216,5 +216,5 @@
       "starlink_id": "ut11800705-82113804-190b85ca"
     }
   ],
-  "timestamp": "2026-12-01T08:54:08"
+  "timestamp": "2026-12-02T08:30:59"
 }
