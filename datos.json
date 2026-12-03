@@ -5,9 +5,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "03/12/2026-04:13:57"
+        "ultima_lectura": "03/12/2026-09:36:12"
       },
       "camaras": [
         {
@@ -39,12 +39,12 @@
     },
     {
       "_estado": {
-        "online": false
+        "online": true
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "03/12/2026-04:13:57"
+        "ultima_lectura": "03/12/2026-09:36:12"
       },
       "camaras": [
         {
@@ -79,9 +79,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "03/12/2026-04:13:12"
+        "ultima_lectura": "03/12/2026-09:36:12"
       },
       "camaras": [
         {
@@ -116,9 +116,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "03/12/2026-04:13:57"
+        "ultima_lectura": "03/12/2026-09:36:12"
       },
       "camaras": [
         {
@@ -143,12 +143,12 @@
     },
     {
       "_estado": {
-        "online": false
+        "online": true
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "03/12/2026-04:14:12"
+        "ultima_lectura": "03/12/2026-09:36:12"
       },
       "camaras": [
         {
@@ -183,9 +183,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "03/12/2026-04:14:12"
+        "ultima_lectura": "03/12/2026-09:36:27"
       },
       "camaras": [
         {
@@ -214,7 +214,22 @@
       "nombre": "SOCOMPA",
       "sede": "NOA",
       "starlink_id": "ut11800705-82113804-190b85ca"
+    },
+    {
+      "_estado": {
+        "online": false
+      },
+      "antena": {
+        "estado": "FAIL",
+        "nombre": "KIT STARLINK N° 20 - MINI - DISPONIBLE",
+        "ultima_lectura": "—"
+      },
+      "camaras": [],
+      "estado_proyecto": "Inactivo",
+      "nombre": "RIO TINTO",
+      "sede": "NOA",
+      "starlink_id": "ut51a0188b-0512800e-9a99ead6"
     }
   ],
-  "timestamp": "2026-12-03T08:22:41"
+  "timestamp": "2026-12-03T09:44:55"
 }
