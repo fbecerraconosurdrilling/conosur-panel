@@ -7,7 +7,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "08/12/2026-20:38:27"
+        "ultima_lectura": "09/12/2026-00:38:57"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "08/12/2026-20:38:42"
+        "ultima_lectura": "09/12/2026-00:38:57"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "08/12/2026-20:38:42"
+        "ultima_lectura": "09/12/2026-00:38:57"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "08/12/2026-20:38:27"
+        "ultima_lectura": "09/12/2026-00:38:57"
       },
       "camaras": [
         {
@@ -185,7 +185,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "08/12/2026-20:38:42"
+        "ultima_lectura": "09/12/2026-00:38:57"
       },
       "camaras": [
         {
@@ -231,5 +231,5 @@
       "starlink_id": "ut51a0188b-0512800e-9a99ead6"
     }
   ],
-  "timestamp": "2026-12-09T08:34:16"
+  "timestamp": "2026-12-09T08:39:29"
 }
