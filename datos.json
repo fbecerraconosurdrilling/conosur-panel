@@ -7,7 +7,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "09/12/2026-22:15:27"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "09/12/2026-22:15:42"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "09/12/2026-22:15:27"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "09/12/2026-22:15:42"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -148,7 +148,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "09/12/2026-22:15:27"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -185,7 +185,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "09/12/2026-22:15:27"
+        "ultima_lectura": "10/12/2026-01:59:27"
       },
       "camaras": [
         {
@@ -221,7 +221,7 @@
       },
       "antena": {
         "estado": "FAIL",
-        "nombre": "KIT STARLINK N° 20 - MINI - DISPONIBLE",
+        "nombre": "KIT STARLINK N° 08 - V2 - ARIZARO 02",
         "ultima_lectura": "—"
       },
       "camaras": [
@@ -250,8 +250,8 @@
       "estado_proyecto": "Activo",
       "nombre": "RIO TINTO",
       "sede": "NOA",
-      "starlink_id": "ut51a0188b-0512800e-9a99ead6"
+      "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-10T08:44:49"
+  "timestamp": "2026-12-10T08:50:02"
 }
