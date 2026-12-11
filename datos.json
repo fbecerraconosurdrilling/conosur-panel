@@ -7,9 +7,31 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "11/12/2026-03:11:42"
+        "ultima_lectura": "11/12/2026-06:40:57"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "OK",
+          "name": "MARI - HY06 - CI",
+          "serial": "BH3710402",
+          "tipo": "MARI - HY06 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "MARI - HY06 - CE",
+          "serial": "BF7706548",
+          "tipo": "MARI - HY06 - CE",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "FAIL",
+          "name": "MARI - HY06 - CT",
+          "serial": "K96399545",
+          "tipo": "MARI - HY06 - CT",
+          "ultima_conexion": null
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "MARIANA",
       "sede": "NOA",
@@ -22,9 +44,31 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "11/12/2026-03:11:57"
+        "ultima_lectura": "11/12/2026-06:40:57"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "OK",
+          "name": "MARI - HY04 - CI",
+          "serial": "K96399637",
+          "tipo": "MARI - HY04 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "MARI - HY04 - CE",
+          "serial": "BC8859756",
+          "tipo": "MARI - HY04 - CE",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "MARI - HY04 - CT",
+          "serial": "L42488931",
+          "tipo": "MARI - HY04 - CT",
+          "ultima_conexion": null
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "MARIANA 2",
       "sede": "NOA",
@@ -39,7 +83,29 @@
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
         "ultima_lectura": "10/12/2026-09:08:27"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "FAIL",
+          "name": "PIR -  R3 - CI",
+          "serial": "K96399197",
+          "tipo": "PIR -  R3 - CI",
+          "ultima_conexion": 1796903713.394367
+        },
+        {
+          "estado": "FAIL",
+          "name": "PIR - R3 - CE",
+          "serial": "K91685117",
+          "tipo": "PIR - R3 - CE",
+          "ultima_conexion": 1796903713.394367
+        },
+        {
+          "estado": "FAIL",
+          "name": "PIR - R3 - CT",
+          "serial": "L42488899",
+          "tipo": "PIR - R3 - CT",
+          "ultima_conexion": 1796903713.394367
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "PIRQUITAS 1",
       "sede": "NOA",
@@ -52,9 +118,24 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "11/12/2026-03:11:42"
+        "ultima_lectura": "11/12/2026-06:40:57"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "OK",
+          "name": "PIR2 - HY03 - CI",
+          "serial": "K96400793",
+          "tipo": "PIR2 - HY03 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "FAIL",
+          "name": "PIR2 - HY03 -CT",
+          "serial": "K91685085",
+          "tipo": "PIR2 - HY03 -CT",
+          "ultima_conexion": 1796212303.0964825
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "PIRQUITAS 2",
       "sede": "NOA",
@@ -67,9 +148,31 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "11/12/2026-03:11:42"
+        "ultima_lectura": "11/12/2026-06:40:57"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "FAIL",
+          "name": "CERRLIN - HY01 - CI",
+          "serial": "K96400783",
+          "tipo": "CERRLIN - HY01 - CI",
+          "ultima_conexion": 1796384121.4390852
+        },
+        {
+          "estado": "FAIL",
+          "name": "CERRLIN - HY01 - CE",
+          "serial": "BC8859595",
+          "tipo": "CERRLIN - HY01 - CE",
+          "ultima_conexion": 1796384121.4390852
+        },
+        {
+          "estado": "FAIL",
+          "name": "CERRLIN - HY01 - CT",
+          "serial": "L42488892",
+          "tipo": "CERRLIN - HY01 - CT",
+          "ultima_conexion": 1796384121.4390852
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "CERRO LINDO",
       "sede": "NOA",
@@ -82,9 +185,31 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "11/12/2026-03:11:42"
+        "ultima_lectura": "11/12/2026-06:40:57"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "OK",
+          "name": "SOCOM - R4 - CT",
+          "serial": "J64968547",
+          "tipo": "SOCOM - R4 - CT",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "SOCOM - R4 - CI",
+          "serial": "BH3710157",
+          "tipo": "SOCOM - R4 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "FAIL",
+          "name": "Zonda - Exterior",
+          "serial": "BF7706790",
+          "tipo": "Zonda - Exterior",
+          "ultima_conexion": null
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "SOCOMPA",
       "sede": "NOA",
@@ -99,12 +224,34 @@
         "nombre": "KIT STARLINK N° 08 - V2 - RIO TINTO",
         "ultima_lectura": "—"
       },
-      "camaras": [],
+      "camaras": [
+        {
+          "estado": "FAIL",
+          "name": "ARIZ 2 -  FO01 - CI",
+          "serial": "K96399233",
+          "tipo": "ARIZ 2 -  FO01 - CI",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "OK",
+          "name": "RTINTO - PAR01 - CE",
+          "serial": "BC8859691",
+          "tipo": "RTINTO - PAR01 - CE",
+          "ultima_conexion": null
+        },
+        {
+          "estado": "FAIL",
+          "name": "ARIZ 2 - FO01 - CT",
+          "serial": "L42488893",
+          "tipo": "ARIZ 2 - FO01 - CT",
+          "ultima_conexion": null
+        }
+      ],
       "estado_proyecto": "Activo",
       "nombre": "RIO TINTO",
       "sede": "NOA",
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-11T08:19:10"
+  "timestamp": "2026-12-11T08:24:23"
 }
