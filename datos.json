@@ -5,9 +5,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "14/12/2026-08:37:12"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -42,9 +42,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "14/12/2026-08:37:12"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -79,9 +79,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "14/12/2026-08:37:12"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -116,9 +116,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "14/12/2026-08:37:12"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -146,9 +146,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "14/12/2026-08:36:57"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -183,9 +183,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "14/12/2026-08:37:12"
+        "ultima_lectura": "14/12/2026-11:27:12"
       },
       "camaras": [
         {
@@ -203,10 +203,10 @@
           "ultima_conexion": null
         },
         {
-          "estado": "FAIL",
-          "name": "Zonda - Exterior",
+          "estado": "OK",
+          "name": "SOCOM - R4 - CE",
           "serial": "BF7706790",
-          "tipo": "Zonda - Exterior",
+          "tipo": "SOCOM - R4 - CE",
           "ultima_conexion": null
         }
       ],
@@ -220,9 +220,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 08 - V2 - RIO TINTO",
-        "ultima_lectura": "14/12/2026-08:35:42"
+        "ultima_lectura": "14/12/2026-11:26:57"
       },
       "camaras": [
         {
@@ -253,5 +253,5 @@
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-14T08:37:41"
+  "timestamp": "2026-12-14T15:52:20"
 }
