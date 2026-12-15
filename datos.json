@@ -7,7 +7,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "15/12/2026-01:57:57"
+        "ultima_lectura": "15/12/2026-05:39:42"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "15/12/2026-01:58:12"
+        "ultima_lectura": "15/12/2026-05:39:57"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "15/12/2026-01:57:57"
+        "ultima_lectura": "15/12/2026-05:39:42"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "15/12/2026-01:57:57"
+        "ultima_lectura": "15/12/2026-05:39:57"
       },
       "camaras": [
         {
@@ -148,7 +148,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "15/12/2026-01:57:57"
+        "ultima_lectura": "15/12/2026-05:39:42"
       },
       "camaras": [
         {
@@ -159,18 +159,18 @@
           "ultima_conexion": null
         },
         {
-          "estado": "FAIL",
+          "estado": "OK",
           "name": "CERRLIN - HY01 - CE",
           "serial": "BC8859595",
           "tipo": "CERRLIN - HY01 - CE",
-          "ultima_conexion": 1796384121.4390852
+          "ultima_conexion": null
         },
         {
-          "estado": "FAIL",
+          "estado": "OK",
           "name": "CERRLIN - HY01 - CT",
           "serial": "L42488892",
           "tipo": "CERRLIN - HY01 - CT",
-          "ultima_conexion": 1796384121.4390852
+          "ultima_conexion": null
         }
       ],
       "estado_proyecto": "Activo",
@@ -185,7 +185,7 @@
       "antena": {
         "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "15/12/2026-01:58:12"
+        "ultima_lectura": "15/12/2026-05:39:57"
       },
       "camaras": [
         {
@@ -253,5 +253,5 @@
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-15T08:32:41"
+  "timestamp": "2026-12-15T08:37:55"
 }
