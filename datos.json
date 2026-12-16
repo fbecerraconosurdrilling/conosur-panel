@@ -7,7 +7,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -44,7 +44,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -81,7 +81,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -118,7 +118,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -148,7 +148,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -185,7 +185,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
@@ -222,14 +222,14 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 08 - V2 - RIO TINTO",
-        "ultima_lectura": "16/12/2026-08:39:12"
+        "ultima_lectura": "16/12/2026-08:44:27"
       },
       "camaras": [
         {
           "estado": "FAIL",
-          "name": "ARIZ 2 -  FO01 - CI",
+          "name": "RTINTO -  PAR01 - CI",
           "serial": "K96399233",
-          "tipo": "ARIZ 2 -  FO01 - CI",
+          "tipo": "RTINTO -  PAR01 - CI",
           "ultima_conexion": null
         },
         {
@@ -241,9 +241,9 @@
         },
         {
           "estado": "FAIL",
-          "name": "ARIZ 2 - FO01 - CT",
+          "name": "RTINTO - PAR01 - CT",
           "serial": "L42488893",
-          "tipo": "ARIZ 2 - FO01 - CT",
+          "tipo": "RTINTO - PAR01 - CT",
           "ultima_conexion": null
         }
       ],
@@ -253,5 +253,5 @@
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-16T08:39:55"
+  "timestamp": "2026-12-16T08:45:05"
 }
