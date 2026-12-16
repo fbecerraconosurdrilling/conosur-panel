@@ -7,7 +7,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 23 - MINI - SOCOMPA 02",
-        "ultima_lectura": "16/12/2026-08:49:27"
+        "ultima_lectura": "16/12/2026-11:11:57"
       },
       "camaras": [
         {
@@ -39,49 +39,12 @@
     },
     {
       "_estado": {
-        "online": false
-      },
-      "antena": {
-        "estado": "OK",
-        "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "16/12/2026-08:49:12"
-      },
-      "camaras": [
-        {
-          "estado": "OK",
-          "name": "MARI - HY04 - CI",
-          "serial": "K96399637",
-          "tipo": "MARI - HY04 - CI",
-          "ultima_conexion": null
-        },
-        {
-          "estado": "FAIL",
-          "name": "MARI - HY04 - CE",
-          "serial": "BC8859756",
-          "tipo": "MARI - HY04 - CE",
-          "ultima_conexion": 1796988263.7362573
-        },
-        {
-          "estado": "OK",
-          "name": "MARI - HY04 - CT",
-          "serial": "L42488931",
-          "tipo": "MARI - HY04 - CT",
-          "ultima_conexion": null
-        }
-      ],
-      "estado_proyecto": "Activo",
-      "nombre": "MARIANA 2",
-      "sede": "NOA",
-      "starlink_id": "ut01000000-00000000-00e8f13c"
-    },
-    {
-      "_estado": {
         "online": true
       },
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 09 - V2 - PIRQUITAS 02",
-        "ultima_lectura": "16/12/2026-08:49:27"
+        "ultima_lectura": "16/12/2026-11:11:57"
       },
       "camaras": [
         {
@@ -113,42 +76,12 @@
     },
     {
       "_estado": {
-        "online": false
-      },
-      "antena": {
-        "estado": "OK",
-        "nombre": "KIT STARLINK N° 03 - V2 - PIRQUITAS 1",
-        "ultima_lectura": "16/12/2026-08:49:42"
-      },
-      "camaras": [
-        {
-          "estado": "OK",
-          "name": "PIR2 - HY03 - CI",
-          "serial": "K96400793",
-          "tipo": "PIR2 - HY03 - CI",
-          "ultima_conexion": null
-        },
-        {
-          "estado": "FAIL",
-          "name": "PIR2 - HY03 -CT",
-          "serial": "K91685085",
-          "tipo": "PIR2 - HY03 -CT",
-          "ultima_conexion": 1796212303.0964825
-        }
-      ],
-      "estado_proyecto": "Activo",
-      "nombre": "PIRQUITAS 2",
-      "sede": "NOA",
-      "starlink_id": "ut01000000-00000000-00ed639d"
-    },
-    {
-      "_estado": {
         "online": true
       },
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 07 - V2 - ARIZARO 01",
-        "ultima_lectura": "16/12/2026-08:49:27"
+        "ultima_lectura": "16/12/2026-11:11:42"
       },
       "camaras": [
         {
@@ -185,7 +118,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "16/12/2026-08:49:42"
+        "ultima_lectura": "16/12/2026-11:11:57"
       },
       "camaras": [
         {
@@ -222,7 +155,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 08 - V2 - RIO TINTO",
-        "ultima_lectura": "16/12/2026-08:49:42"
+        "ultima_lectura": "16/12/2026-11:11:57"
       },
       "camaras": [
         {
@@ -253,5 +186,5 @@
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-16T08:50:16"
+  "timestamp": "2026-12-16T11:12:42"
 }
