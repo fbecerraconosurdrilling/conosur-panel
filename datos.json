@@ -116,9 +116,9 @@
         "online": false
       },
       "antena": {
-        "estado": "OK",
+        "estado": "FAIL",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "28/12/2026-10:23:42"
+        "ultima_lectura": "29/12/2026-00:49:27"
       },
       "camaras": [
         {
@@ -129,11 +129,11 @@
           "ultima_conexion": null
         },
         {
-          "estado": "FAIL",
+          "estado": "OK",
           "name": "SOCOM - R4 - CI",
           "serial": "BH3710157",
           "tipo": "SOCOM - R4 - CI",
-          "ultima_conexion": 1798026283.1819973
+          "ultima_conexion": null
         },
         {
           "estado": "OK",
@@ -186,5 +186,5 @@
       "starlink_id": "ut01000000-00000000-00d64fa3"
     }
   ],
-  "timestamp": "2026-12-28T10:24:19"
+  "timestamp": "2026-12-29T08:09:47"
 }
