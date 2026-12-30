@@ -81,7 +81,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "30/12/2026-15:04:42"
+        "ultima_lectura": "30/12/2026-15:09:57"
       },
       "camaras": [
         {
@@ -118,15 +118,15 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "30/12/2026-15:04:57"
+        "ultima_lectura": "30/12/2026-15:05:57"
       },
       "camaras": [
         {
-          "estado": "OK",
+          "estado": "FAIL",
           "name": "MARI - HY04 - CI",
           "serial": "K96399637",
           "tipo": "MARI - HY04 - CI",
-          "ultima_conexion": null
+          "ultima_conexion": 1798653933.4069893
         },
         {
           "estado": "FAIL",
@@ -136,11 +136,11 @@
           "ultima_conexion": 1796988263.7362573
         },
         {
-          "estado": "OK",
+          "estado": "FAIL",
           "name": "MARI - HY04 - CT",
           "serial": "L42488931",
           "tipo": "MARI - HY04 - CT",
-          "ultima_conexion": null
+          "ultima_conexion": 1798653933.4069893
         }
       ],
       "estado_proyecto": "Activo",
@@ -149,5 +149,5 @@
       "starlink_id": "ut01000000-00000000-00e8f13c"
     }
   ],
-  "timestamp": "2026-12-30T15:05:33"
+  "timestamp": "2026-12-30T15:10:44"
 }
