@@ -81,7 +81,7 @@
       "antena": {
         "estado": "OK",
         "nombre": "KIT STARLINK N° 22 - MINI - SOCOMPA 03",
-        "ultima_lectura": "30/12/2026-15:15:12"
+        "ultima_lectura": "30/12/2026-15:20:27"
       },
       "camaras": [
         {
@@ -116,9 +116,9 @@
         "online": false
       },
       "antena": {
-        "estado": "FAIL",
+        "estado": "OK",
         "nombre": "KIT STARLINK N° 01 - SOCOMPA 1",
-        "ultima_lectura": "30/12/2026-15:05:57"
+        "ultima_lectura": "30/12/2026-15:20:12"
       },
       "camaras": [
         {
@@ -149,5 +149,5 @@
       "starlink_id": "ut01000000-00000000-00e8f13c"
     }
   ],
-  "timestamp": "2026-12-30T15:15:57"
+  "timestamp": "2026-12-30T15:21:10"
 }
